@@ -1,0 +1,29 @@
+[
+  {
+    "product_spec_id": "cfc36964-0fe4-46e4-a833-52580cae2006",
+    "saved_at": "2026-03-27T11:47:39.389292+00:00",
+    "product": {
+      "id": "sample-project",
+      "name": "Sample Project",
+      "version": "1.0.0",
+      "type": "service",
+      "deployment_mode": "fresh",
+      "install_path": "/opt/scanner",
+      "run_as_user": "deploy",
+      "runtime": {
+        "type": "python",
+        "version": "3.12",
+        "version_strategy": "minimum"
+      }
+    },
+    "resources": {
+      "min_ram_mb": 1024,
+      "min_disk_mb": 2048,
+      "min_cpu_cores": 2,
+      "max_cpu_load": 0.8
+    },
+    "dependencies": {},
+    "network": {},
+    "secrets": {}
+  }
+]
